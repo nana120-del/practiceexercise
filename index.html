@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+</body>
+,<script>
+//1
+    let answer = prompt("Are you wearing your school ID? (yes/no)").toLowerCase;
+
+    if (answer === "yes") {
+    alert("Welcome to the event!");
+    } else {
+    alert("Please show your ID.");
+    }
+// 2
+    let student = prompt("Are you a student? (yes/no)").toLowerCase();
+    let senior = prompt("Are you a senior citizen? (yes/no)").toLowerCase();
+
+    if (student === "yes" || senior === "yes") {
+    alert("You get a discounted fare.");
+    } else {
+    alert("You will pay the regular fare.");
+    }
+//3
+    let score = Number(prompt("Enter your quiz score (0-100):"));
+
+    if (score < 0 || score > 100) {
+    alert("Invalid");
+    } 
+    else if (score >= 90) {
+    alert("Excellent");
+    } 
+    else if (score >= 75) {
+    alert("Good job");
+    } 
+    else if (score >= 60) {
+    alert("u pass");
+    } 
+    else {
+    document.getElementById("3").innerHTML = "brudaa";
+    }
+//4
+    let choice = prompt("Choose a data promo (A, B, C):");
+    choice = choice.toUpperCase();
+
+    switch(choice) {
+        case "A":
+            alert("1GB for 1 day");
+            break;
+
+        case "B":
+            alert("5GB for 7 days");
+            break;
+
+        case "C":
+            alert("10GB for 30 days");
+            break;
+
+        default:
+            alert("Invalid");
+    }
+//5
+    let name = prompt("Enter your full name:").toLowerCase;
+    let count = 0;
+    
+    for (let i = ; i < name.length; i++) { 
+        if (name == 'a' || name == 'e' || name == 'i' || name == 'o' || name == 'u') {
+            count++
+        }
+    }
+
+
+</script>
+</html>
